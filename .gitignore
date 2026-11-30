@@ -219,3 +219,7 @@ __marimo__/
 
 # Списки друзей реальных пользователей VK
 lab3/results
+
+# Данные итогового проекта хранятся локально
+final_project/data
+final_project/models
